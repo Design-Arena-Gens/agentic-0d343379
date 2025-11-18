@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --brightness: 1; --scale: 1; }
+
+html, body, #__next { height: 100%; }
+body { filter: brightness(var(--brightness)); }
+
+/***** macOS-like UI helpers *****/
+.glass { background: rgba(255,255,255,0.06); backdrop-filter: saturate(180%) blur(18px); }
+.window-shadow { box-shadow: 0 18px 50px rgba(0,0,0,0.35), 0 0 0 1px rgba(255,255,255,0.06) inset; }
+.titlebar { background: linear-gradient(rgba(255,255,255,0.08), rgba(255,255,255,0.02)); }
+.resize-handle { position:absolute; right:0; bottom:0; width:14px; height:14px; cursor:nwse-resize; }
+
+.xterm { font-size: 12px; }
